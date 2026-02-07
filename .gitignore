@@ -1,0 +1,18 @@
+# Python sanal ortam dosyaları
+venv/
+.venv/
+env/
+
+# Python derleme dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE ve sistem dosyaları
+.vscode/
+.idea/
+.DS_Store
+
+# Veri setleri ve gizli anahtarlar
+*.csv
+.env
